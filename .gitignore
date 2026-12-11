@@ -1,0 +1,13 @@
+node_modules/
+frontend/node_modules/
+frontend/dist/
+artifacts/
+cache/
+types/
+fhevmTemp/
+.secrets/
+deployments/
+.env*
+coverage/
+*.log
+.DS_Store
