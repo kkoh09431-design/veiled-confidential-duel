@@ -71,7 +71,7 @@ public-decrypt showdown 8 vs 10, KMS-proof-verified settle, pot paid):
 - settle (proof-verified): `0xac4958d04e28be5ee4ffc602b0594d69d187f9776d57bd59484e096500b0a0a3`
 
 **Demo / frontend link**
-`[YOU — hosted link if deployed, otherwise repo + local run instructions]`
+`https://kkoh09431-design.github.io/veiled-confidential-duel/`
 
 **Repository link**
 `https://github.com/kkoh09431-design/veiled-confidential-duel`
@@ -103,7 +103,7 @@ instructions on the form before pasting]`
       + `frontend/src/config.ts`
 - [x] One full hand played on Sepolia (tx hashes noted above)
 - [x] Repo pushed, README renders, no secrets committed
-- [ ] Frontend reachable (hosted link or clear local-run instructions)
+- [x] Frontend reachable (hosted link or clear local-run instructions)
 - [ ] Video recorded (real person, ≤3 min) and link works logged-out
 - [ ] X post published, link works logged-out
 - [ ] Payout wallet address double-checked character by character
