@@ -47,3 +47,5 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+# Pages source: GitHub Actions (enabled 2026-12-12)
