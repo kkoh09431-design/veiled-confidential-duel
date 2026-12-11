@@ -14,7 +14,7 @@ Bet 20 on a 3 and make them fold? Your card is mucked forever — never decrypte
 
 On a transparent chain this game collapses: public hole cards, no bluffing, no decision. With FHE, the rules are public and the hands are not.
 
-Live on Sepolia: https://github.com/kkoh09431-design/veiled-confidential-duel
+Live on Sepolia: https://kkoh09431-design.github.io/veiled-confidential-duel/
 Contract: https://sepolia.etherscan.io/address/0xA8d58C9729767695B6A1C9E51b734EDFB5A453e8
 
 Built for Zama Developer Program Season 5: Confidential Gaming. 🔐
@@ -29,4 +29,4 @@ I built VEILED for @zama_fhe Season 5: a heads-up bluffing duel where your hole 
 
 Only you can peek. Fold and it's mucked forever. Showdown settles against a KMS-signed proof, verified on-chain.
 
-Poker without a dealer, on Sepolia: https://github.com/kkoh09431-design/veiled-confidential-duel 🃏🔐
+Poker without a dealer, on Sepolia: https://kkoh09431-design.github.io/veiled-confidential-duel/ 🃏🔐
