@@ -74,7 +74,7 @@ public-decrypt showdown 8 vs 10, KMS-proof-verified settle, pot paid):
 `[YOU — hosted link if deployed, otherwise repo + local run instructions]`
 
 **Repository link**
-`[YOU — push ~/workspace/zama-season5-game to GitHub and paste the URL]`
+`https://github.com/kkoh09431-design/veiled-confidential-duel`
 (Remember: `.secrets/` is gitignored; never commit it.)
 
 **Tech stack**
@@ -102,7 +102,7 @@ instructions on the form before pasting]`
 - [x] Contract deployed to Sepolia, address filled into README + this file
       + `frontend/src/config.ts`
 - [x] One full hand played on Sepolia (tx hashes noted above)
-- [ ] Repo pushed, README renders, no secrets committed
+- [x] Repo pushed, README renders, no secrets committed
 - [ ] Frontend reachable (hosted link or clear local-run instructions)
 - [ ] Video recorded (real person, ≤3 min) and link works logged-out
 - [ ] X post published, link works logged-out
