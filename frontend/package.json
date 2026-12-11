@@ -1,0 +1,1 @@
+{"dependencies":{"@zama-fhe/relayer-sdk":"^0.4.1","ethers":"^6.16.0"},"devDependencies":{"typescript":"^5.9.3","vite":"^7.0.0"},"name":"veiled-frontend","private":true,"scripts":{"build":"tsc && vite build","dev":"vite","preview":"vite preview"},"type":"module","version":"1.0.0"}
